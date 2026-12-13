@@ -1,14 +1,14 @@
 # Flappy-WishHexer
 
-##🧙‍♂️ Flappy-WishHexer
+###🧙‍♂️ Flappy-WishHexer
 
 Flappy-WishHexer is a magical arcade endless-runner game built with the Unity Engine. Inspired by the classic Flappy Bird, this project swaps the traditional bird and green pipes for a young boy sorcerer navigating his way through an enchanted forest filled with towering tree trunks!
 
-## 🎮 Gameplay Overview
+### 🎮 Gameplay Overview
 
 Take control of a young sorcerer-in-training as he uses his magical levitation to fly through dangerous woodland obstacles. Tap to cast a quick upward burst of magic, time your movements carefully, and weave between ancient tree trunks to achieve the highest score possible!
 
-## ✨ Key Features
+### ✨ Key Features
 
 Magical Theme: Play as a charming boy sorcerer dodging mystical tree trunks instead of standard pipes.
 
