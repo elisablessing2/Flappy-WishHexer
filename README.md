@@ -10,13 +10,13 @@ Take control of a young sorcerer-in-training as he uses his magical levitation t
 
 ### ✨ Key Features
 
-❇️Magical Theme: Play as a charming boy sorcerer dodging mystical tree trunks instead of standard pipes.
+❇️Magical Theme: Play as a charming boy sorcerer dodging mystical tree trunks.
 
-❇️Classic Arcade Mechanics: Simple, responsive one-touch/one-button controls that are easy to learn but challenging to master.
+❇️Classic Arcade Mechanics: Simple, responsive one-button controls that are fun to play in a relaxing moment.
 
-❇️Score Tracking: Earn points for every set of tree trunks you successfully pass, with local high-score saving.
+❇️Score Tracking: Earn points for every set of tree trunks you successfully pass.
 
-❇️Built in Unity: Smooth 2D physics, custom animations, and retro-inspired audio effects.
+❇️Built in Unity: Smooth 2D physics, and UI design for game flow. 
 
 ### 🛠️ Tech Stack & Requirements
 
