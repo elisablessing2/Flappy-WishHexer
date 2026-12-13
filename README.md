@@ -1,6 +1,6 @@
 # Flappy-WishHexer
 
-###🧙‍♂️ Flappy-WishHexer
+### 🧙‍♂️ Flappy-WishHexer
 
 Flappy-WishHexer is a magical arcade endless-runner game built with the Unity Engine. Inspired by the classic Flappy Bird, this project swaps the traditional bird and green pipes for a young boy sorcerer navigating his way through an enchanted forest filled with towering tree trunks!
 
